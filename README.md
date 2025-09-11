@@ -33,7 +33,7 @@ I'm currently a Master's student at **BYU** specializing in Computer Science wit
 
 ## 🌐 Find Me Online
 
-- **Website:** [rsinema.net](https://rsinema.net)
+- **Website:** [rsinema.com](https://rsinema.com)
 
 ---
 > _"The most disastrous thing you can ever learn is your first programming language." - **Alan Kay**_  
