@@ -2,7 +2,7 @@
 
 Software/AI engineer at Enzy, building products with LLMs at the core. Recently graduated from BYU with a Master's in Computer Science (ML emphasis).
 
-Outside of work: film photography, golf, and skateboarding (yes, I can kickflip).
+Outside of work: film photography, golf, and skateboarding.
 
 ## What I work with
 
