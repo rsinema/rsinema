@@ -2,13 +2,14 @@
 
 Software/AI engineer at Enzy, building products with LLMs at the core. Recently graduated from BYU with a Master's in Computer Science (ML emphasis).
 
-Outside of work: film photography, golf, and skateboarding.
+Outside of work: film photography, golf, skateboarding and gaming.
 
 ## What I work with
 
 - **ML**: Deep learning, probabilistic ML, Bayesian methods, NLP, computer vision
-- **Languages**: Python, TypeScript, C#
-- **Infra**: AWS, Docker, Kubernetes, Terraform
+- **Agents**: LangChain, Evaluation of Agent Systems
+- **Languages**: Python, TypeScript
+- **Infra**: AWS, Postgres, Docker, Terraform/OpenTofu
 
 ## Projects
 
