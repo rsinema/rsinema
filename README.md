@@ -15,7 +15,7 @@ Outside of work: film photography, golf, skateboarding and gaming.
 
 [**probcal**](https://github.com/spencermyoung513/probcal) — A new metric for evaluating the calibration of probabilistic deep learning models.
 
-[**Computational Photography Optimizer**](https://github.com/AnsonSavage/CS_673_photograph_optimization_framework) — A creative system that collaborates with users to improve their photography.
+[**Computational Photography Optimizer**](https://github.com/rsinema/CS_673_photograph_optimization_framework) — A creative system that collaborates with users to improve their photography.
 
 ## Elsewhere
 
