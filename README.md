@@ -1,13 +1,13 @@
 # Riley Sinema
 
-Software/AI engineer at Enzy, building products with LLMs at the core. Recently graduated from BYU with a Master's in Computer Science (ML emphasis).
+AI engineer at [Lantern Specialty Care](https://lanterncare.com), re-architecting our application across the full stack and building AI tools for members and care advocates: a public MCP server and voice agents that help on calls. Recently graduated from BYU with a Master's in Computer Science (ML emphasis).
 
 Outside of work: film photography, golf, skateboarding and gaming.
 
 ## What I work with
 
 - **ML**: Deep learning, probabilistic ML, Bayesian methods, NLP, computer vision
-- **Agents**: LangChain, Evaluation of Agent Systems
+- **Agents**: LangChain/LangGraph, MCP servers, voice agents and text-to-speech, evaluation of agent systems
 - **Languages**: Python, TypeScript
 - **Infra**: AWS, Postgres, Docker, Terraform/OpenTofu
 
